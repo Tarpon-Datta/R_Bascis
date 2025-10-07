@@ -19,3 +19,4 @@ my_mean <- function(vec_values){
   }
   return(total_sum/my_length(vec_values))
 }
+my_mean(c(19,23,29,31))
