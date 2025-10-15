@@ -1,3 +1,5 @@
+#7(b)
+
 c("Hi", TRUE, 47) 
 # output: "Hi"   "TRUE" "47"
 # Reason: it converts everything in to character string 

@@ -7,7 +7,7 @@ n <- 7
 
 #10(b)
 10^2-6
-# someone expected (10^(2-6)) this kind of calculation.
+# I expected (10^(2-6)) this kind of calculation.
 # R calculate this---> 10^2 = 100 --> 100 - 6 = 94.
 
 #10(c)

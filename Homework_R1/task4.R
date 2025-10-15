@@ -25,3 +25,4 @@ fizzbuzz <- function(number){
   }
   
 }
+number<-30
