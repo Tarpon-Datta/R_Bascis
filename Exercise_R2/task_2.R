@@ -11,7 +11,7 @@ my_list <-
 # (a) Look at the structure of my_list with str()
 str(my_list)
 
-# (b) Access the second element of the list by name and by index.
+# (b) Access the second element of the list by index and by name.
 my_list[[2]]
 my_list[["name_of_second_element"]]
 

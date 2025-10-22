@@ -4,7 +4,7 @@ vec <- sample(c(1:100, Inf, -Inf, NA),
               replace = TRUE,
               prob = c(rep(80 / (100 * 102), 102), 20 / 100))
 
-subset <- vec[!is.na(vec) & is.finite(vec) & vec %% 2 == 1 & vec > 50]
+subset <- vec[vec %% 2 == 1 & vec > 50]
 subset
 
 # (b) Get the indices of the NAs in vec.

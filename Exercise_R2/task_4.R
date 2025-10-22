@@ -1,7 +1,8 @@
 # (a) explain the difference between A*B and A%*%B
 A <- matrix(c(1:4), nrow = 2, byrow = TRUE)
 B <- matrix(c(5:8), nrow = 2, byrow = TRUE)
-
+A
+B
 A*B     # here result is calculated (1×5, 2×6, 3×7, 4×8) like this
 
 A %*% B # here is calculated like this (1×5 + 2×7) = 19, (1×6 + 2×8) = 22
