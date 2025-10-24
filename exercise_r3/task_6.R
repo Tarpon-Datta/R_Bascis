@@ -2,6 +2,8 @@
 head(mtcars)
 
 # (a) Extract a dataframe that only contains the columns disp and hp.
+library(dplyr)
+library(tidyverse)
 
 # Using dplyr
 df_dplyr_a <- mtcars %>%

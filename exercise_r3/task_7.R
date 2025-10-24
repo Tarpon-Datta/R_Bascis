@@ -17,7 +17,7 @@ tail(c)
 #  (d) 
 d <- starwars %>%
   filter(hair_color == "n/a") %>%
-  pull(name)
+  pull(is.na(name))
 d   # Here I am getting this output.. character(0)
 #  (e) 
 e <- iris %>%
